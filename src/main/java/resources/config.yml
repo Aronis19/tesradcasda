@@ -1,0 +1,35 @@
+# Casova zona pro vypocet pevných casu keyallu.
+# Pro Cesko pouzij: Europe/Prague
+timezone: "Europe/Prague"
+
+# Prvni keyall cas v ramci dne.
+# Pri 00:00:00 a intervalu 03:00:00 budou keyally v 00:00, 03:00, 06:00, ...
+start-time: "00:00:00"
+
+# Interval mezi keyally. Vychozi jsou 3 hodiny.
+interval: "03:00:00"
+
+# Format placeholderu %zevyxmanagement_keyall%.
+# HH:mm:ss vrati napr. 03:00:00.
+placeholder-format: "HH:mm:ss"
+
+# Hodnoty pro TAB placeholder %zevyxmanagement_gender_tab%.
+# Chatovy gender placeholder %zevyxmanagement_gender% zustava podle configu pluginu ZevyxManagementGender.
+gender-tab-placeholders:
+  none: "%img_non%"
+  men: "%img_man%"
+  women: "%img_woman%"
+  transgeder: "%img_transgender%"
+
+messages:
+  no-permission: "&cNa tohle nemas opravneni."
+  reload: "&aZevyxManagement byl znovu nacten."
+  next: "&aDalsi KeyAll bude za &f%time%&a."
+  started: "&6KeyAll zacal!"
+
+# Prikazy se spousti z konzole.
+# Placeholdery:
+# %player% = jmeno hrace
+# %uuid% = UUID hrace
+rewards:
+  - "crate key give %player% vote 1"
